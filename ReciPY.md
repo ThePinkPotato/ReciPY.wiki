@@ -1,6 +1,6 @@
 ReciPY is a tool that lets you script recipe changes for datapacks.
 
-### Installation
+## Installation
 To install ReciPY, place the events.py file in any folder, and then create a new python file with the following code
 ```
 from events import Datapackinator 
@@ -12,7 +12,7 @@ The arguments of `Datapackinator` are:
 - `description`: The description in `pack.mcmeta`
 - `delete`: Whether you want ReciPY to automatically delete files and regenerate the datapack every time your script is ran.
 
-### Usage
+## Usage
 To generate your datapack, simply run the python file you are scripting in, and the datpack will be output in the same folder as the `events.py` file. Changing your script should change your datapack files automatically when you run the program again.
 
 ### Roadmap
