@@ -1,5 +1,3 @@
-# ReciPY
-
 ReciPY is a tool that lets you script recipe changes for datapacks.
 
 ### Installation
