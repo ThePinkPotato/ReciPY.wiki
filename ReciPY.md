@@ -15,7 +15,7 @@ The arguments of `Datapackinator` are:
 ## Usage
 To generate your datapack, simply run the python file you are scripting in, and the datpack will be output in the same folder as the `events.py` file. Changing your script should change your datapack files automatically when you run the program again.
 
-### Roadmap
+## Roadmap
 - Tag manipulation
 - Modded recipes
 - Loot tables
